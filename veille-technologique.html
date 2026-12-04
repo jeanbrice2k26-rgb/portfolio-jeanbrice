@@ -33,8 +33,14 @@
     .watch-image-link{display:block;line-height:0;border-radius:9px;overflow:hidden}
     .watch-image-link .watch-topic-image{transition:transform .35s ease}
     .watch-image-link:hover .watch-topic-image{transform:scale(1.035)}
-    .watch-intro-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px auto 30px;align-items:stretch}
-    .watch-intro-grid .watch-block{margin:0;height:100%;padding:20px 22px}
+    .watch-intro-grid{display:grid;grid-template-columns:1fr;gap:22px;margin:22px auto 38px;align-items:stretch;max-width:1120px}
+    .watch-intro-grid .watch-block{margin:0;padding:24px 28px;border-top:4px solid #3b82c4;background:linear-gradient(145deg,#ffffff16,#0d1b34)}
+    .watch-intro-grid .watch-block:nth-child(2){border-top-color:#a477d5}
+    .watch-info-title{display:flex;align-items:center;gap:15px;margin-bottom:12px}
+    .watch-info-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border:2px solid #5b9bd5;border-radius:50%;color:#8fc5ff;font-size:1.55rem;font-weight:700}
+    .watch-intro-grid .watch-block:nth-child(2) .watch-info-icon{border-color:#a477d5;color:#c5a4f0}
+    .watch-info-title h2{margin:0;color:#f3f6fc;font-size:clamp(1.15rem,2.4vw,1.65rem)}
+    .watch-intro-grid .watch-block p{margin:0;color:#d3dbea;line-height:1.75}
     .watch-intro-grid .watch-block p{margin-bottom:0}
     .watch-subthemes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 30px;align-items:stretch}
     .watch-card{max-width:none;min-width:0;margin:0;padding:15px}
@@ -80,13 +86,19 @@
         <p class="watch-intro">Cette veille présente deux thématiques liées à l’intelligence artificielle : les technologies qui permettent de faire fonctionner les systèmes d’IA et leur utilisation pour renforcer la cybersécurité. Chaque thématique présente des sujets précis, illustrés et accompagnés de ressources documentaires.</p>
 
         <div class="watch-intro-grid">
-          <section class="watch-block" id="presentation-thematiques">
-            <h2>Présentation des thématiques</h2>
-            <p>Cette veille porte sur les technologies qui font fonctionner l’IA et sur son utilisation pour protéger les systèmes informatiques.</p>
+          <section class="watch-block" id="definition-veille">
+            <div class="watch-info-title">
+              <span class="watch-info-icon" aria-hidden="true">⌕</span>
+              <h2>Qu’est-ce qu’une veille technologique&nbsp;?</h2>
+            </div>
+            <p>La veille technologique consiste à rechercher et suivre régulièrement des informations sur les innovations et les évolutions techniques. Dans mon portfolio, elle me permet de mieux comprendre les technologies de l’intelligence artificielle, leurs infrastructures et leurs applications en cybersécurité.</p>
           </section>
-          <section class="watch-block" id="methode-consultation">
-            <h2>Méthode de consultation</h2>
-            <p>Je consulte des sources spécialisées et institutionnelles, vérifie les informations et leurs dates, puis j’en retiens les éléments essentiels.</p>
+          <section class="watch-block" id="outils-personnels">
+            <div class="watch-info-title">
+              <span class="watch-info-icon" aria-hidden="true">◎</span>
+              <h2>Quels outils j’utilise pour ma veille technologique&nbsp;?</h2>
+            </div>
+            <p>Pour suivre mes deux thématiques, je m’appuie sur Google Actualités pour repérer les nouveautés, le CERT-FR pour consulter les alertes de sécurité, Microsoft Learn pour approfondir les aspects techniques et YouTube pour compléter mes recherches avec des tutoriels et des présentations.</p>
           </section>
         </div>
 
