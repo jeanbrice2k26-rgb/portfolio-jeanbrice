@@ -38,6 +38,41 @@
     .table-actions a{display:inline-flex;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:800;background:linear-gradient(135deg,#f2d58a,#bd9144);color:#10182b}
     .table-actions a.secondary{background:#17345b;color:#f2d58a;border:1px solid #d4ad55}
     @media(max-width:720px){.e5-wrap{margin-top:16px}.synth-table{font-size:.72rem}}
+
+    .download-synth{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border:0;border-radius:999px;background:linear-gradient(135deg,#f2d58b,#bd9144);color:#10182b;font-weight:850;font-size:1rem;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px #0003;transition:transform .25s,box-shadow .25s}
+    .download-synth:hover{transform:translateY(-3px);box-shadow:0 14px 30px #0005}
+    .projects-area{margin:52px auto 30px}
+    .projects-area>h2{color:#f2d58b;text-align:center;margin:0 0 8px}
+    .projects-lead{text-align:center;color:var(--muted);max-width:760px;margin:0 auto 28px}
+    .project-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .project-card{overflow:hidden;border:1px solid #d4ad5570;border-radius:18px;background:linear-gradient(145deg,#142844,#0b1430);box-shadow:0 16px 36px #0003}
+    .project-art{display:block;width:100%;height:auto;aspect-ratio:16/8;background:#08152b}
+    .project-art .glow{animation:glowPulse 3.8s ease-in-out infinite alternate}
+    .project-art .orbit{transform-origin:250px 112px;animation:orbitTurn 16s linear infinite}
+    .project-art .float{animation:floatUp 4s ease-in-out infinite}
+    @keyframes glowPulse{from{opacity:.42}to{opacity:1}}
+    @keyframes orbitTurn{to{transform:rotate(360deg)}}
+    @keyframes floatUp{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    .project-card-content{padding:22px}
+    .project-card-content .tag{display:inline-block;padding:5px 10px;border:1px solid #d4ad5577;border-radius:30px;color:#f2d58b;font-size:.75rem;font-weight:750}
+    .project-card-content h3{margin:12px 0 8px;color:#f2d58b;font-size:1.25rem}
+    .project-card-content p{color:#dce6f5;line-height:1.7;margin:0 0 17px}
+    .project-detail-link{display:inline-flex;padding:10px 16px;border-radius:999px;background:#d4ad55;color:#10182b;text-decoration:none;font-weight:800}
+    .project-detail-link:hover{filter:brightness(1.08);transform:translateY(-2px)}
+    @media(max-width:760px){.project-cards{grid-template-columns:1fr}}
+    @media print{
+      @page{size:A3 landscape;margin:8mm}
+      body{background:#fff!important;color:#111!important}
+      header,footer,.section-label,.e5-intro,.table-help,.table-actions,.projects-area{display:none!important}
+      .e5-wrap{margin:0!important;width:100%!important;max-width:none!important}
+      .table-shell{overflow:visible!important;border:0!important;box-shadow:none!important}
+      .synth-table{width:100%!important;min-width:0!important;font-size:6.5pt!important;color:#111!important}
+      .synth-table th,.synth-table td{padding:4px 3px!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+      .synth-table .actions{font-size:5.2pt!important}
+      .synth-table thead .competence-head th:first-child{width:17%}
+      .synth-table thead .competence-head th:nth-child(2){width:7%}
+    }
+
   </style>
 </head>
 <body>
@@ -136,9 +171,80 @@
       </div>
       <p class="table-help">Les cases sont toutes visibles : les compétences déjà mobilisées sont cochées pour le diagramme et le portfolio ; les autres restent vides afin de pouvoir être complétées au fil de la formation. LinkedIn reste non coché tant que cette activité n’est pas réalisée.</p>
       <div class="table-actions">
-        <a href="documentation-portfolio.html">Voir la documentation du portfolio</a>
-        <a class="secondary" href="index.html">Retour à l’accueil</a>
+        <button class="download-synth" type="button" onclick="window.print()">↓ Télécharger mon tableau de synthèse</button>
       </div>
+
+      <section class="projects-area" aria-labelledby="projects-title">
+        <h2 id="projects-title">Réalisations et projets</h2>
+        <p class="projects-lead">Retrouvez une présentation de chaque projet et la démarche suivie pour le concevoir et le réaliser.</p>
+        <div class="project-cards">
+          <article class="project-card">
+            <svg class="project-art" viewBox="0 0 500 250" role="img" aria-label="Illustration animée d'un portfolio numérique sur ordinateur">
+              <defs>
+                <linearGradient id="pf-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10264a"/><stop offset="1" stop-color="#071126"/></linearGradient>
+                <linearGradient id="pf-screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b4e83"/><stop offset="1" stop-color="#0b1930"/></linearGradient>
+                <linearGradient id="pf-gold"><stop stop-color="#f4dc9b"/><stop offset="1" stop-color="#bd9144"/></linearGradient>
+              </defs>
+              <rect width="500" height="250" fill="url(#pf-bg)"/>
+              <circle class="glow" cx="395" cy="50" r="95" fill="#1e8be8" opacity=".18"/>
+              <circle class="glow" cx="80" cy="200" r="70" fill="#16c4bd" opacity=".12"/>
+              <g class="orbit" fill="none" stroke="#d4ad55" stroke-width="1.5" opacity=".7"><ellipse cx="250" cy="112" rx="220" ry="78" transform="rotate(-13 250 112)"/></g>
+              <g class="float">
+                <rect x="95" y="34" width="310" height="166" rx="12" fill="#050b17" stroke="#d4ad55" stroke-width="3"/>
+                <rect x="106" y="45" width="288" height="144" rx="6" fill="url(#pf-screen)"/>
+                <rect x="106" y="45" width="288" height="22" rx="6" fill="#0a1427"/>
+                <circle cx="120" cy="56" r="3" fill="#f2d58a"/><circle cx="132" cy="56" r="3" fill="#15c4bd"/><circle cx="144" cy="56" r="3" fill="#6ba6ff"/>
+                <text x="125" y="98" fill="#f2d58a" font-size="18" font-weight="700">MON PORTFOLIO</text>
+                <text x="125" y="120" fill="#f4f7ff" font-size="10">BTS SIO · OPTION SISR</text>
+                <rect x="125" y="134" width="102" height="34" rx="5" fill="#173c67" stroke="#d4ad55"/>
+                <rect x="237" y="134" width="70" height="34" rx="5" fill="#123d4c" stroke="#15c4bd"/>
+                <rect x="317" y="134" width="62" height="34" rx="5" fill="#173c67" stroke="#d4ad55"/>
+                <path d="M75 202H425L400 218H100Z" fill="#aab9ce" stroke="#f2d58a" stroke-width="2"/>
+              </g>
+              <g class="glow" fill="#15c4bd"><circle cx="55" cy="54" r="4"/><circle cx="442" cy="173" r="4"/><circle cx="67" cy="143" r="2.5"/></g>
+              <text x="250" y="239" text-anchor="middle" fill="#dce6f5" font-size="10" letter-spacing="3">CONCEPTION · DESIGN · PUBLICATION</text>
+            </svg>
+            <div class="project-card-content">
+              <span class="tag">Réalisation en cours de formation</span>
+              <h3>Portfolio numérique – BTS SIO SISR</h3>
+              <p>Conception d’un site personnel pour présenter mon parcours, mes compétences, mes réalisations, mon tableau de synthèse et ma veille technologique. Le portfolio est développé progressivement au fil de la formation.</p>
+              <a class="project-detail-link" href="documentation-portfolio.html">Détails du projet</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <svg class="project-art" viewBox="0 0 500 250" role="img" aria-label="Illustration animée du site DJE GROUPE">
+              <defs>
+                <linearGradient id="dje-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06172d"/><stop offset=".58" stop-color="#123a66"/><stop offset="1" stop-color="#062b43"/></linearGradient>
+                <linearGradient id="dje-gold"><stop stop-color="#f5dc9a"/><stop offset="1" stop-color="#bd9144"/></linearGradient>
+              </defs>
+              <rect width="500" height="250" fill="url(#dje-bg)"/>
+              <circle class="glow" cx="405" cy="55" r="100" fill="#14a6db" opacity=".22"/>
+              <circle class="glow" cx="75" cy="200" r="70" fill="#d4ad55" opacity=".12"/>
+              <g class="orbit" fill="none" stroke="url(#dje-gold)" stroke-width="2"><ellipse cx="250" cy="115" rx="225" ry="78" transform="rotate(-15 250 115)"/></g>
+              <g class="float">
+                <rect x="83" y="32" width="334" height="174" rx="12" fill="#050b17" stroke="#d4ad55" stroke-width="3"/>
+                <rect x="94" y="43" width="312" height="152" rx="6" fill="#0b1c34"/>
+                <text x="112" y="72" fill="#f2d58a" font-size="11" font-weight="700">DJE GROUPE</text>
+                <text x="112" y="116" fill="#f5f7ff" font-size="31" font-weight="800">DJE <tspan fill="#f2bd52">GROUPE</tspan></text>
+                <text x="114" y="138" fill="#e1eaf8" font-size="12" font-style="italic">Une vision, mille ambitions.</text>
+                <rect x="113" y="154" width="106" height="25" rx="5" fill="#173b61" stroke="#d4ad55"/>
+                <rect x="228" y="154" width="92" height="25" rx="5" fill="#123f50" stroke="#15c4bd"/>
+                <rect x="329" y="154" width="63" height="25" rx="5" fill="#173b61" stroke="#d4ad55"/>
+                <path d="M60 208H440L414 224H86Z" fill="#aab9ce" stroke="#f2d58a" stroke-width="2"/>
+              </g>
+              <g class="glow" fill="#15c4bd"><circle cx="42" cy="65" r="4"/><circle cx="456" cy="180" r="4"/><circle cx="55" cy="156" r="2.5"/></g>
+              <text x="250" y="241" text-anchor="middle" fill="#dce6f5" font-size="10" letter-spacing="3">SITE VITRINE · SERVICES NUMÉRIQUES</text>
+            </svg>
+            <div class="project-card-content">
+              <span class="tag">Réalisation personnelle</span>
+              <h3>DJE GROUPE – Site de services numériques</h3>
+              <p>Création d’un site vitrine pour présenter une activité de services numériques, organiser les prestations, afficher les tarifs et proposer un parcours de contact et de commande. Les fonctionnalités nécessitant des services externes restent à configurer et à tester.</p>
+              <a class="project-detail-link" href="details-projet-personnel.html">Détails du projet</a>
+            </div>
+          </article>
+        </div>
+      </section>
     </section>
   </main>
   <footer><div class="container">© 2026 DJÉDJÉ JEAN BRICE EMMANUEL ZOGBA · Portfolio personnel</div></footer>
