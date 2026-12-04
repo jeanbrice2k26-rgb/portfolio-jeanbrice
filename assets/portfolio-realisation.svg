@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="t d">
+<title id="t">Portfolio informatique BTS SIO SISR</title><desc id="d">Ordinateur affichant une interface de portfolio numérique sur un bureau bleu nuit et champagne.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17283B"/><stop offset="1" stop-color="#52796F"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#26364A"/><stop offset="1" stop-color="#101D2D"/></linearGradient></defs>
+<rect width="1200" height="650" fill="url(#bg)"/><circle cx="970" cy="120" r="220" fill="#B08D57" opacity=".18"/><circle cx="150" cy="550" r="180" fill="#E8DDC8" opacity=".09"/>
+<rect x="190" y="95" width="820" height="430" rx="28" fill="#0B1420" stroke="#E8DDC8" stroke-width="10"/><rect x="215" y="120" width="770" height="380" rx="10" fill="url(#screen)"/>
+<rect x="215" y="120" width="770" height="48" fill="#0D1928"/><circle cx="246" cy="144" r="8" fill="#B08D57"/><circle cx="273" cy="144" r="8" fill="#52796F"/><circle cx="300" cy="144" r="8" fill="#E8DDC8"/>
+<text x="275" y="235" fill="#E8DDC8" font-family="Arial" font-size="46" font-weight="700">PORTFOLIO BTS SIO</text><text x="275" y="282" fill="#B08D57" font-family="Arial" font-size="27">OPTION SISR · SESSION 2026</text>
+<rect x="275" y="330" width="250" height="105" rx="12" fill="#26364A" stroke="#B08D57" stroke-width="3"/><rect x="550" y="330" width="170" height="105" rx="12" fill="#26364A" stroke="#52796F" stroke-width="3"/><rect x="745" y="330" width="190" height="105" rx="12" fill="#26364A" stroke="#B08D57" stroke-width="3"/>
+<text x="400" y="390" text-anchor="middle" fill="#E8DDC8" font-family="Arial" font-size="25">COMPÉTENCES</text><text x="635" y="390" text-anchor="middle" fill="#E8DDC8" font-family="Arial" font-size="25">PROJETS</text><text x="840" y="390" text-anchor="middle" fill="#E8DDC8" font-family="Arial" font-size="25">VEILLE</text>
+<path d="M115 540H1085L1010 590H190Z" fill="#D6C6A8" stroke="#B08D57" stroke-width="5"/><rect x="480" y="548" width="240" height="9" rx="5" fill="#8C795B"/></svg>
