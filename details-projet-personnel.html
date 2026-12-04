@@ -1,30 +1,63 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Détail du projet personnel | DJE GROUPE</title><link rel="stylesheet" href="styles.css">
+<html lang="fr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Détails du projet personnel | DJE GROUPE</title><link rel="stylesheet" href="styles.css">
 <style>
-.detail-wrap{max-width:1000px;margin:auto}.detail-hero{margin:28px 0;padding:30px;border:1px solid #d4ad5570;border-top:3px solid var(--gold);border-radius:16px;background:linear-gradient(145deg,#142844,#0b1430)}.detail-hero h1,.detail-section h2{color:var(--gold-light)}.detail-hero p,.detail-section p,.detail-section li{color:var(--muted);line-height:1.75}.detail-section{margin:28px 0;padding:24px;border:1px solid #d4ad5545;border-radius:14px;background:#0b143080}.detail-section h2{margin-top:0}.detail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.detail-item{padding:16px;border:1px solid #d4ad5545;border-radius:12px;background:#142844}.detail-item h3{color:var(--gold-light);margin-top:0}.detail-item p{margin-bottom:0}.detail-btn{display:inline-block;margin:6px;padding:12px 18px;border-radius:999px;background:linear-gradient(135deg,#f2d58a,#bd9144);color:#10182b;text-decoration:none;font-weight:800}.detail-btn.alt{background:#17345b;color:#f2d58a;border:1px solid #d4ad55}
-</style></head><body>
+.project-detail{max-width:1050px;margin:0 auto}
+.project-banner{position:relative;overflow:hidden;min-height:340px;margin:28px 0 30px;padding:38px;border-radius:22px;background:radial-gradient(circle at 82% 18%,#52796f99,transparent 28%),linear-gradient(125deg,#101f31,#263f50 60%,#17283b);border:1px solid #B08D5780;box-shadow:0 22px 55px #17283b35;display:flex;align-items:center}
+.project-banner:after{content:"";position:absolute;width:310px;height:210px;right:7%;bottom:-60px;border:1px solid #D9C49E88;border-radius:18px;box-shadow:0 0 0 12px #D9C49E12,0 0 0 25px #D9C49E0d;transform:rotate(-8deg)}
+.banner-copy{position:relative;z-index:1;max-width:620px}
+.banner-copy .kicker{color:#D9C49E;font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.banner-copy h1{color:#F1E9DC!important;font-size:clamp(2.2rem,5vw,3.8rem);margin:12px 0}
+.banner-copy p{color:#E8E1D7;max-width:580px}
+.banner-tag{display:inline-block;margin-top:10px;padding:8px 13px;border:1px solid #D9C49E88;border-radius:30px;color:#F1E9DC;font-size:.85rem}
+.detail-section{margin:24px 0;padding:27px 30px;border-radius:15px;background:#C5B69C;border-left:4px solid #89683E;box-shadow:0 12px 30px #17283b14}
+.detail-section h2{margin:0 0 13px;color:#76562F!important;font-size:1.45rem}
+.detail-section p,.detail-section li{color:#293A43;line-height:1.8}
+.detail-section ul{padding-left:22px}
+.detail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:16px}
+.detail-item{padding:18px;border-radius:12px;background:#26364A;border:1px solid #89683E66}
+.detail-item h3{margin:0 0 7px;color:#D9C49E}
+.detail-item p{margin:0;color:#F1E9DC;font-size:.94rem}
+.detail-actions{margin:30px 0;padding:28px;border-radius:16px;background:#17283B;border:1px solid #B08D5777}
+.detail-actions h2{margin:0 0 8px;color:#D9C49E}
+.detail-actions p{color:#E7E0D5}
+.detail-btn{display:inline-block;margin:7px 8px 0 0;padding:12px 20px;border-radius:30px;background:#D9C49E;color:#17283B;text-decoration:none;font-weight:800;border:1px solid #D9C49E}
+.detail-btn.alt{background:transparent;color:#F1E9DC;border-color:#D9C49E}
+.detail-btn:hover{transform:translateY(-2px);filter:brightness(.94)}
+@media(max-width:650px){.project-banner{padding:27px 22px;min-height:300px}.project-banner:after{right:-100px;opacity:.5}.detail-section{padding:22px 18px}}
+</style></head>
+<body>
 <header><nav class="container" aria-label="Navigation principale"><a class="brand" href="index.html">DJÉDJÉ JEAN BRICE EMMANUEL <span>BTS SIO SISR</span></a><ul><li><a href="index.html">Accueil</a></li><li><a href="epreuve5.html">Épreuve 5</a></li><li><a href="epreuve6.html">Épreuve 6</a></li><li><a href="entreprise.html">Entreprise</a></li><li><a href="veille-technologique.html">Veille technologique</a></li></ul></nav></header>
-<main><section><div class="container detail-wrap">
-<div class="section-label">Projet personnel · Développement web</div>
-<div class="detail-hero"><p class="section-label">FICHE DE PRÉSENTATION</p><h1>DJE GROUPE – Site de présentation de services numériques</h1><p>J’ai conçu un site web personnel pour présenter un projet de services numériques et structurer son offre. Le travail porte sur l’organisation des pages, la présentation des services, la mise en valeur de démonstrations et la création de parcours permettant au visiteur de découvrir le projet, de préparer une demande ou de prendre contact.</p><p>Ce projet me permet de mettre en pratique les bases du développement web et de réfléchir à l’expérience utilisateur : une information compréhensible, une navigation cohérente et une présentation adaptée aux différents écrans.</p></div>
-<div class="detail-section"><h2>Aperçu du projet</h2><p>Le site s’organise autour d’une page d’accueil qui présente l’identité du projet et ses objectifs. Des pages complémentaires détaillent les services, les réalisations de démonstration, les tarifs, la présentation du projet, les commandes, l’espace client et les moyens de contact.</p><p>La direction visuelle repose sur une identité sobre et professionnelle. Les textes et les appels à l’action guident le visiteur vers les informations utiles sans surcharger les pages.</p></div>
-<div class="detail-section"><h2>Fonctionnalités clés</h2><div class="detail-grid">
-<div class="detail-item"><h3>Accueil</h3><p>Présentation du projet, de son identité et de sa proposition de valeur.</p></div>
-<div class="detail-item"><h3>Catalogue de services</h3><p>Pages dédiées aux services numériques et aux documents professionnels.</p></div>
-<div class="detail-item"><h3>Réalisations de démonstration</h3><p>Présentation de maquettes et d’exemples fictifs pour illustrer les formats proposés.</p></div>
-<div class="detail-item"><h3>Tarifs</h3><p>Informations tarifaires de lancement et précisions sur le contenu des prestations.</p></div>
-<div class="detail-item"><h3>Commande et contact</h3><p>Parcours pour présenter un besoin, préparer une demande et contacter le projet.</p></div>
-<div class="detail-item"><h3>Espace client</h3><p>Rubrique prévue pour orienter les visiteurs vers un espace de suivi de projet.</p></div>
-</div></div>
-<div class="detail-section"><h2>Défis techniques</h2><ul><li>Construire une navigation multi-pages cohérente et facile à utiliser.</li><li>Créer une identité visuelle homogène avec HTML et CSS.</li><li>Adapter les mises en page aux écrans mobiles et aux ordinateurs.</li><li>Organiser les contenus et les appels à l’action pour guider le visiteur.</li><li>Vérifier les liens entre les pages et maintenir une structure de fichiers claire.</li></ul></div>
-<div class="detail-section"><h2>Informations et environnement</h2><div class="detail-grid">
-<div class="detail-item"><h3>Nature du projet</h3><p>Projet personnel de conception et de développement web.</p></div>
-<div class="detail-item"><h3>Technologies</h3><p>HTML5 et CSS3, avec JavaScript pour certaines interactions de l’interface.</p></div>
-<div class="detail-item"><h3>Outils</h3><p>Visual Studio Code et GitHub.</p></div>
-<div class="detail-item"><h3>Hébergement</h3><p>Projet publié sur GitHub Pages.</p></div>
-</div></div>
-<div class="detail-section"><h2>Organisation et démarche de réalisation</h2><p>La réalisation a été menée en plusieurs étapes : définition de l’objectif du site, organisation des rubriques, rédaction des contenus, création de la mise en page, puis vérification des liens et de l’affichage. Une attention particulière a été portée à la cohérence entre les pages afin que le visiteur puisse comprendre rapidement le projet et trouver les informations recherchées.</p><p>Le projet a également demandé de réfléchir à la distinction entre les éléments de présentation et les fonctionnalités qui nécessitent un traitement technique complémentaire. Cette démarche permet de faire évoluer le site progressivement, sans présenter comme terminées des fonctions qui restent à intégrer ou à tester.</p></div>
-<div class="detail-section"><h2>Compétences mobilisées et pistes d’amélioration</h2><ul><li>Structurer un projet web en plusieurs pages reliées entre elles.</li><li>Organiser et hiérarchiser des contenus destinés aux visiteurs.</li><li>Mettre en forme une interface cohérente avec HTML et CSS.</li><li>Gérer les fichiers et les versions du projet avec GitHub.</li><li>Améliorer les tests d’affichage, l’accessibilité et l’expérience sur mobile.</li></ul><p>Les prochaines évolutions pourront porter sur la finalisation et les tests des formulaires, l’amélioration de l’espace client et la mise en place des traitements nécessaires côté serveur lorsque ces fonctions seront développées.</p></div>
-<div class="detail-section"><h2>Voir le projet</h2><p>Vous pouvez découvrir le résultat de cette réalisation en consultant le site web ou examiner son organisation et ses fichiers dans le dépôt GitHub. Les deux accès ci-dessous permettent de distinguer la version destinée aux visiteurs du code source du projet.</p><a class="detail-btn" href="https://jeanbrice2k26-rgb.github.io/DJE-GROUPE-/" target="_blank" rel="noopener">Visiter le site</a><a class="detail-btn alt" href="https://github.com/jeanbrice2k26-rgb/DJE-GROUPE-" target="_blank" rel="noopener">Voir le code source</a></div>
+<main><section><div class="container project-detail">
+<div class="section-label">Projet personnel · Conception et développement web</div>
+<div class="project-banner"><div class="banner-copy"><div class="kicker">Étude de réalisation personnelle</div><h1>DJE GROUPE</h1><p>Conception d’un site web de présentation de services numériques : structuration des pages, mise en valeur de l’offre et création d’un parcours de navigation destiné aux visiteurs.</p><span class="banner-tag">Projet conçu individuellement</span></div></div>
+
+<article class="detail-section"><h2>Aperçu du projet</h2><p>DJE GROUPE est un projet personnel de site web imaginé pour présenter une activité de services numériques. J’ai travaillé sur l’identité du projet, l’organisation des informations et la création de plusieurs pages afin que les visiteurs puissent comprendre l’offre, découvrir les exemples de réalisations et trouver les moyens de contact.</p><p>Le site est construit comme un site vitrine multi-pages. La navigation relie les pages de présentation, de services, de réalisations, de tarifs et de contact. Le projet est distinct du portfolio BTS SIO : il s’agit d’une réalisation personnelle menée en dehors de la rubrique « réalisation en cours de formation ».</p></article>
+
+<article class="detail-section"><h2>Fonctionnalités clés</h2><div class="detail-grid">
+<div class="detail-item"><h3>Présentation</h3><p>Page d’accueil et page de présentation pour expliquer l’identité et les objectifs du projet.</p></div>
+<div class="detail-item"><h3>Services</h3><p>Organisation des prestations et présentation des informations utiles aux visiteurs.</p></div>
+<div class="detail-item"><h3>Réalisations</h3><p>Pages d’exemples et de démonstration pour illustrer les types de productions proposés.</p></div>
+<div class="detail-item"><h3>Tarifs</h3><p>Présentation des offres et des informations tarifaires prévues pour le projet.</p></div>
+<div class="detail-item"><h3>Commande et contact</h3><p>Formulaires de demande et parcours de contact préparés côté interface.</p></div>
+<div class="detail-item"><h3>Espace client</h3><p>Pages prévues pour évoluer vers un suivi des demandes et des livraisons.</p></div>
+</div><p><strong>Précision :</strong> les espaces et traitements qui nécessitent un service externe ou une configuration serveur ne sont pas présentés comme opérationnels tant qu’ils n’ont pas été configurés et testés.</p></article>
+
+<article class="detail-section"><h2>Démarche de conception et de réalisation</h2><ul><li><strong>Définition du besoin :</strong> déterminer le rôle du site et les informations que le visiteur doit trouver.</li><li><strong>Organisation :</strong> répartir les contenus en pages distinctes et définir les liens de navigation.</li><li><strong>Développement :</strong> créer les pages avec HTML, puis construire une identité visuelle commune avec CSS.</li><li><strong>Intégration :</strong> ajouter les textes, les cartes de services, les exemples et les formulaires de contact.</li><li><strong>Vérification :</strong> contrôler les liens, l’affichage sur différentes tailles d’écran et la cohérence générale.</li></ul></article>
+
+<article class="detail-section"><h2>Défis techniques</h2><ul><li>Maintenir une navigation cohérente entre plusieurs pages HTML.</li><li>Conserver une identité graphique uniforme dans l’ensemble du site.</li><li>Adapter les blocs et les formulaires aux écrans mobiles.</li><li>Organiser les liens et les fichiers pour faciliter la maintenance.</li><li>Distinguer les éléments visibles de l’interface des fonctionnalités qui nécessitent une configuration complémentaire.</li></ul></article>
+
+<article class="detail-section"><h2>Environnement technique et compétences mobilisées</h2><div class="detail-grid">
+<div class="detail-item"><h3>HTML5</h3><p>Structure des pages, contenus, formulaires et liens internes.</p></div>
+<div class="detail-item"><h3>CSS3</h3><p>Mise en page, couleurs, composants, responsive design et effets visuels.</p></div>
+<div class="detail-item"><h3>JavaScript</h3><p>Interactions côté navigateur lorsque le projet en a besoin.</p></div>
+<div class="detail-item"><h3>Outils</h3><p>Visual Studio Code pour le développement et GitHub pour la gestion du code source.</p></div>
+</div><p>Cette réalisation m’a permis de travailler la structuration d’un site, la hiérarchisation des contenus, l’intégration web, la gestion de fichiers et la vérification d’une interface.</p></article>
+
+<article class="detail-section"><h2>Bilan et pistes d’évolution</h2><p>Ce projet m’a permis de passer d’une idée de service à une interface web organisée. Il m’a demandé de réfléchir à la fois au contenu, à la navigation et à la cohérence visuelle. Les prochaines évolutions pourront concerner les tests complets des formulaires, la configuration des services nécessaires à l’espace client et l’amélioration de l’accessibilité.</p></article>
+
+<div class="detail-actions"><h2>Voir le projet</h2><p>Pour aller plus loin, vous pouvez consulter le site du projet ou examiner directement les fichiers qui composent sa réalisation.</p><a class="detail-btn" href="https://jeanbrice2k26-rgb.github.io/DJE-GROUPE-/" target="_blank" rel="noopener">Visiter le site</a><a class="detail-btn alt" href="https://github.com/jeanbrice2k26-rgb/DJE-GROUPE-" target="_blank" rel="noopener">Voir le code source</a></div>
 <div><a class="detail-btn alt" href="epreuve5.html">Retour au tableau de synthèse</a></div>
-</div></section></main><footer><div class="container">© 2026 DJÉDJÉ JEAN BRICE EMMANUEL ZOGBA · Portfolio personnel</div></footer></body></html>
+</div></section></main>
+<footer><div class="container">© 2026 DJÉDJÉ JEAN BRICE EMMANUEL ZOGBA · Portfolio personnel</div></footer>
+</body></html>
