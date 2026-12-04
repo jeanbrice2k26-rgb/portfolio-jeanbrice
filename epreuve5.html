@@ -6,6 +6,27 @@
   <meta name="description" content="Portfolio de DJEDJE JEAN BRICE EMMANUEL, étudiant en BTS SIO option SISR.">
   <title>DJEDJE JEAN BRICE EMMANUEL | Épreuve 5</title>
   <link rel="stylesheet" href="styles.css">
+<style>
+    .synthesis-identity { margin-top: 26px; border-top: 3px solid var(--gold); }
+    .synthesis-identity h2 { color: var(--gold-light); font-size: 1.35rem; margin: 0 0 16px; }
+    .identity-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 24px; }
+    .identity-grid p { margin: 0; color: var(--muted); overflow-wrap: anywhere; }
+    .identity-grid strong { color: var(--ink); }
+    .blank-field { display: inline-block; min-width: 100px; border-bottom: 1px solid #afbed4; height: 1em; vertical-align: baseline; }
+    .synthesis-heading { margin: 34px 0 16px; }
+    .synthesis-heading h2 { color: var(--gold-light); font-size: 1.55rem; margin: 0 0 8px; }
+    .synthesis-heading p { color: var(--muted); margin: 0; }
+    .table-scroll { overflow-x: auto; border: 1px solid #d4ad5570; border-radius: 12px; background: #0b1430; }
+    .synthesis-table { width: 100%; min-width: 1120px; border-collapse: collapse; table-layout: fixed; }
+    .synthesis-table th, .synthesis-table td { border: 1px solid #d4ad5570; padding: 12px 10px; text-align: center; vertical-align: middle; }
+    .synthesis-table thead th { background: linear-gradient(145deg, #17345b, #10264a); color: var(--gold-light); font-size: .88rem; line-height: 1.4; }
+    .synthesis-table .realisation-col { width: 230px; }
+    .synthesis-table tbody th { color: var(--ink); text-align: left; background: #142844; font-size: .88rem; }
+    .synthesis-table .group-row th { text-align: center; color: #0b1430; background: var(--gold-light); font-size: .9rem; letter-spacing: .02em; }
+    .synthesis-table .blank-row th { height: 58px; color: var(--muted); font-weight: 500; }
+    .synthesis-table .blank-row td { height: 58px; background: #0d1b36; }
+    @media (max-width: 700px) { .identity-grid { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
   <header>
@@ -19,7 +40,57 @@
       </ul>
     </nav>
   </header>
-  <main>    <section><div class="container"><div class="section-label">BTS SIO · option SISR</div><h1>Épreuve 5</h1><article class="card project"><h3>Support et mise à disposition de services informatiques</h3><p>Situations de support, accompagnement des utilisateurs et mise à disposition de services.</p><small>Ajoute tes situations professionnelles</small></article></div></section></main>
+  <main>
+    <section>
+      <div class="container">
+        <div class="section-label">BTS SIO · Tableau de synthèse</div>
+        <h1>Épreuve 5</h1>
+        <p class="intro">Tableau de synthèse des réalisations professionnelles et des compétences associées.</p>
+
+        <div class="card synthesis-identity">
+          <h2>Informations du candidat</h2>
+          <div class="identity-grid">
+            <p><strong>NOM et prénom :</strong> DJEDJE Emmanuel</p>
+            <p><strong>Centre de formation :</strong> IRIS</p>
+            <p><strong>Option :</strong> <span class="blank-field"></span></p>
+            <p><strong>Adresse URL du portfolio :</strong> <span class="blank-field"></span></p>
+          </div>
+        </div>
+
+        <div class="synthesis-heading">
+          <h2>Tableau de synthèse des réalisations professionnelles</h2>
+          <p>Les compétences sont présentées comme dans le modèle fourni. Les cases restent volontairement vierges.</p>
+        </div>
+
+        <div class="table-scroll" role="region" aria-label="Tableau de synthèse des compétences" tabindex="0">
+          <table class="synthesis-table">
+            <thead>
+              <tr>
+                <th scope="col" class="realisation-col">Réalisations professionnelles / Période</th>
+                <th scope="col">Gérer le patrimoine informatique</th>
+                <th scope="col">Répondre aux incidents et aux demandes d’assistance et d’évolution</th>
+                <th scope="col">Développer la présence en ligne de l’organisation</th>
+                <th scope="col">Travailler en mode projet</th>
+                <th scope="col">Mettre à disposition des utilisateurs un service informatique</th>
+                <th scope="col">Organiser son développement professionnel</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="group-row"><th colspan="7" scope="rowgroup">Réalisation en cours de formation</th></tr>
+              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr class="group-row"><th colspan="7" scope="rowgroup">Réalisations en milieu professionnel en cours de première année</th></tr>
+              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr class="group-row"><th colspan="7" scope="rowgroup">Réalisations en milieu professionnel en cours de seconde année</th></tr>
+              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
   <footer><div class="container">© 2026 DJEDJE JEAN BRICE EMMANUEL · Portfolio personnel</div></footer>
 </body>
 </html>
