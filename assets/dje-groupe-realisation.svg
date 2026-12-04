@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="t d">
+<title id="t">Projet numérique DJE GROUPE</title><desc id="d">Écran de plateforme numérique DJE GROUPE avec modules de services et identité visuelle technologique.</desc>
+<defs><linearGradient id="bg2" x2="1" y2="1"><stop stop-color="#101F31"/><stop offset=".6" stop-color="#26364A"/><stop offset="1" stop-color="#52796F"/></linearGradient><linearGradient id="gold2"><stop stop-color="#E8DDC8"/><stop offset="1" stop-color="#B08D57"/></linearGradient></defs>
+<rect width="1200" height="650" fill="url(#bg2)"/><circle cx="960" cy="110" r="230" fill="#52796F" opacity=".3"/><circle cx="160" cy="570" r="190" fill="#B08D57" opacity=".15"/>
+<rect x="155" y="90" width="890" height="465" rx="28" fill="#08121E" stroke="url(#gold2)" stroke-width="9"/><rect x="180" y="115" width="840" height="415" rx="10" fill="#14283C"/>
+<rect x="180" y="115" width="840" height="55" fill="#0B1928"/><text x="225" y="153" fill="#E8DDC8" font-family="Arial" font-size="28" font-weight="700">DJE GROUPE</text><text x="225" y="260" fill="#E8DDC8" font-family="Arial" font-size="70" font-weight="700">DJE GROUPE</text><text x="230" y="308" fill="#B08D57" font-family="Arial" font-size="29">IDENTITÉ NUMÉRIQUE · SERVICES · WEB</text>
+<g fill="#26364A" stroke="#B08D57" stroke-width="3"><rect x="225" y="365" width="220" height="105" rx="14"/><rect x="490" y="365" width="220" height="105" rx="14"/><rect x="755" y="365" width="220" height="105" rx="14"/></g>
+<g fill="#E8DDC8" font-family="Arial" font-size="25" text-anchor="middle"><text x="335" y="425">PRÉSENTATION</text><text x="600" y="425">SERVICES</text><text x="865" y="425">CONTACT</text></g>
+<path d="M95 570H1105L1025 610H175Z" fill="#D6C6A8" stroke="#B08D57" stroke-width="5"/></svg>
