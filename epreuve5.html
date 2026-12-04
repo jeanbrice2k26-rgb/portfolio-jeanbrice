@@ -1,171 +1,146 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Épreuve 5 du portfolio de DJEDJE JEAN BRICE EMMANUEL, BTS SIO SISR.">
-  <title>DJEDJE JEAN BRICE EMMANUEL | Épreuve 5</title>
+  <meta name="description" content="Tableau de synthèse des réalisations de DJÉDJÉ JEAN BRICE EMMANUEL, BTS SIO SISR.">
+  <title>Épreuve 5 | Tableau de synthèse – DJÉDJÉ JEAN BRICE EMMANUEL</title>
   <link rel="stylesheet" href="styles.css">
   <style>
-    .e5-identity{margin:26px 0;border-top:3px solid var(--gold)}
-    .e5-identity h2,.e5-section h2{color:var(--gold-light)}
-    .identity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
-    .identity-grid p{margin:0;color:var(--muted);overflow-wrap:anywhere}
-    .identity-grid strong{color:var(--ink)}
-    .identity-grid a{color:var(--gold-light);overflow-wrap:anywhere}
-    .e5-section{margin:42px 0}
-    .e5-section>p{color:var(--muted)}
-    .project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:20px}
-    .project-card{overflow:hidden;border:1px solid #d4ad5570;border-radius:16px;background:linear-gradient(145deg,#111e3b,#0b1430);box-shadow:0 12px 30px #0003}
-    .project-visual{min-height:180px;padding:22px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:radial-gradient(circle at 75% 15%,#3b78ad 0,transparent 35%),linear-gradient(135deg,#10264a,#071126)}
-    .dje-logo{width:112px;height:112px;border-radius:24px;border:2px solid #e4c477;display:flex;align-items:center;justify-content:center;color:#f2d58a;font-size:30px;font-weight:900;letter-spacing:-2px;box-shadow:0 0 35px #d4ad5550;background:#0b1430}
-    .project-copy{padding:20px}
-    .project-copy h3{margin:0 0 8px;color:var(--gold-light);font-size:1.2rem}
-    .project-copy p{color:var(--muted);margin:0 0 16px}
-    .project-link{display:inline-flex;align-items:center;justify-content:center;margin:5px 8px 0 0;padding:10px 15px;border-radius:999px;background:linear-gradient(135deg,#e4c477,#b88b3b);color:#10182b;text-decoration:none;font-weight:800;font-size:.88rem}
-    .project-link.secondary{background:#17345b;color:#f2d58a;border:1px solid #d4ad55}
-    .status-pill{display:inline-block;margin-bottom:12px;padding:6px 11px;border:1px solid #d4ad5570;border-radius:999px;background:#172b48;color:#f2d58a;font-size:.78rem;font-weight:700}
-    .empty-professional{padding:28px;border:1px dashed #d4ad5570;border-radius:14px;background:#0b143080;color:var(--muted);text-align:center}
-    .portfolio-preview{width:min(100%,520px);border:1px solid #d4ad55;border-radius:12px;overflow:hidden;background:#f5f2eb;box-shadow:0 15px 34px #0005;transform:perspective(900px) rotateY(-3deg)}
-    .preview-top{height:22px;background:#142844;display:flex;align-items:center;gap:5px;padding:0 10px}
-    .preview-dot{width:6px;height:6px;border-radius:50%;background:#e4c477}
-    .preview-body{display:grid;grid-template-columns:1fr 1fr;min-height:150px;color:#142844}
-    .preview-text{padding:18px 12px}
-    .preview-text small{color:#94702f;font-weight:800;letter-spacing:.08em}
-    .preview-text strong{display:block;font-size:18px;margin:8px 0}
-    .preview-text span{font-size:10px;color:#46556b}
-    .preview-photo{width:100%;height:100%;min-height:150px;object-fit:cover;object-position:center 25%}
-    .synthesis-heading{margin:34px 0 16px}
-    .synthesis-heading h2{color:var(--gold-light);font-size:1.45rem}
+    .e5-head{margin:28px 0 24px;padding:24px 26px;border:1px solid #d4ad5570;border-top:3px solid var(--gold);border-radius:14px;background:linear-gradient(145deg,#142844,#0b1430)}
+    .e5-head .session{text-align:right;color:var(--gold-light);font-weight:700;letter-spacing:.06em}
+    .e5-head h1{text-align:center;margin:10px 0 22px}
+    .candidate-lines{display:grid;grid-template-columns:1fr 1fr;gap:12px 30px;color:var(--muted)}
+    .candidate-lines strong{color:var(--ink)}
+    .candidate-lines .url{grid-column:1/-1;overflow-wrap:anywhere}
+    .candidate-lines a{color:var(--gold-light)}
+    .synth-title{margin:30px 0 12px;color:var(--gold-light)}
+    .table-note{color:var(--muted);font-size:.9rem}
     .table-scroll{overflow-x:auto;border:1px solid #d4ad5570;border-radius:12px;background:#0b1430}
-    .synthesis-table{width:100%;min-width:1250px;border-collapse:collapse;table-layout:fixed}
-    .synthesis-table th,.synthesis-table td{border:1px solid #a9c7eb;padding:10px 8px;text-align:center;vertical-align:middle}
-    .synthesis-table thead th{background:linear-gradient(145deg,#17345b,#10264a);color:#f2d58a;font-size:.8rem;line-height:1.35}
-    .synthesis-table thead .realisation-col{width:250px}
-    .synthesis-table thead .period-col{width:100px}
-    .synthesis-table .competency-detail{display:block;margin-top:7px;color:#d5e5f7;font-size:.67rem;font-weight:400;text-align:left}
-    .synthesis-table tbody th{color:#f4f7fc;text-align:left;background:#142844;font-size:.82rem}
-    .synthesis-table tbody td{height:38px;background:#163b68}
-    .synthesis-table .period-cell{background:#102744;color:#dce9f8;font-size:.78rem}
-    .synthesis-table .group-row th{text-align:center;color:#0b1430;background:#e4c477;font-size:.88rem}
+    .synth-table{width:100%;min-width:1180px;border-collapse:collapse;table-layout:fixed;font-size:.78rem}
+    .synth-table th,.synth-table td{border:1px solid #b8cce2;padding:8px 7px;vertical-align:middle}
+    .synth-table thead th{background:linear-gradient(145deg,#17345b,#10264a);color:#f2d58a;text-align:center}
+    .synth-table thead th:first-child{width:260px}
+    .synth-table thead th:nth-child(2){width:105px}
+    .synth-table .skill-list{display:block;text-align:left;color:#e3edf8;font-weight:400;font-size:.68rem;line-height:1.35;margin-top:8px}
+    .synth-table .skill-list span{display:block;margin:4px 0}
+    .synth-table tbody th{background:#142844;color:#f5f7fb;text-align:left;font-weight:650}
+    .synth-table tbody td{background:#15375e;text-align:center;color:#f5f7fb}
+    .synth-table .period{background:#102744;color:#dce9f8}
+    .synth-table .group th{background:#e4c477;color:#10182b;text-align:center;font-size:.85rem}
+    .synth-table .empty td{background:#0d1b36;color:#b9c9dc;text-align:center;font-style:italic;padding:15px}
+    .e5-section{margin:42px 0}
+    .e5-section h2{color:var(--gold-light);margin-bottom:10px}
+    .e5-intro{color:var(--muted);max-width:850px}
+    .project-card{display:grid;grid-template-columns:minmax(220px,34%) 1fr;gap:22px;align-items:stretch;margin-top:18px;padding:18px;border:1px solid #d4ad5570;border-radius:16px;background:linear-gradient(145deg,#142844,#0b1430);box-shadow:0 12px 30px #0003}
+    .project-image-link{display:block;position:relative;overflow:hidden;border-radius:12px;min-height:220px;background:radial-gradient(circle at 75% 15%,#4c82ae 0,transparent 35%),linear-gradient(135deg,#10264a,#071126)}
+    .project-image-link img{width:100%;height:100%;min-height:220px;object-fit:cover;object-position:center 25%;display:block;transition:transform .5s}
+    .project-image-link:hover img{transform:scale(1.045)}
+    .project-image-link:after{content:"Ouvrir le portfolio";position:absolute;left:14px;bottom:14px;padding:9px 13px;border-radius:999px;background:#e4c477;color:#10182b;font-weight:800;font-size:.8rem}
+    .project-copy{padding:6px 4px}
+    .project-copy h3{color:var(--gold-light);margin:7px 0}
+    .project-copy p{color:var(--muted)}
+    .status-pill{display:inline-block;padding:6px 11px;border:1px solid #d4ad5570;border-radius:999px;background:#172b48;color:#f2d58a;font-size:.78rem;font-weight:700}
+    .project-link{display:inline-flex;margin:8px 8px 0 0;padding:11px 17px;border-radius:999px;text-decoration:none;font-weight:800;background:linear-gradient(135deg,#e4c477,#b88b3b);color:#10182b}
+    .project-link.secondary{background:#17345b;color:#f2d58a;border:1px solid #d4ad55}
+    .empty-professional{padding:24px;border:1px dashed #d4ad5570;border-radius:14px;background:#0b143080;color:var(--muted);text-align:center}
     .download-area{text-align:center;margin:44px 0 24px;padding:26px;border:1px solid #d4ad5570;border-radius:16px;background:linear-gradient(145deg,#142844,#0b1430)}
     .download-area p{color:var(--muted)}
-    .download-btn,.home-btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;margin:7px;border-radius:999px;text-decoration:none;font-weight:800;background:linear-gradient(135deg,#f2d58a,#bd9144);color:#10182b}
+    .download-btn,.home-btn{display:inline-flex;padding:13px 22px;margin:7px;border-radius:999px;text-decoration:none;font-weight:800;background:linear-gradient(135deg,#f2d58a,#bd9144);color:#10182b}
     .home-btn{background:#17345b;color:#f2d58a;border:1px solid #d4ad55}
-    @media(max-width:700px){.identity-grid{grid-template-columns:1fr}.preview-body{grid-template-columns:1fr}.preview-photo{max-height:160px}.project-visual{min-height:150px}}
+    @media(max-width:720px){.candidate-lines{grid-template-columns:1fr}.candidate-lines .url{grid-column:auto}.e5-head .session{text-align:left}.project-card{grid-template-columns:1fr}.project-image-link{min-height:190px}.project-image-link img{max-height:250px}}
   </style>
 </head>
 <body>
   <header>
     <nav class="container" aria-label="Navigation principale">
-      <a class="brand" href="index.html">DJEDJE JEAN BRICE EMMANUEL <span>BTS SIO SISR</span></a>
+      <a class="brand" href="index.html">DJÉDJÉ JEAN BRICE EMMANUEL <span>BTS SIO SISR</span></a>
       <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="epreuve5.html">Épreuve 5</a></li>
-        <li><a href="epreuve6.html">Épreuve 6</a></li>
-        <li><a href="entreprise.html">Entreprise</a></li>
+        <li><a href="index.html">Accueil</a></li><li><a href="epreuve5.html">Épreuve 5</a></li>
+        <li><a href="epreuve6.html">Épreuve 6</a></li><li><a href="entreprise.html">Entreprise</a></li>
         <li><a href="veille-technologique.html">Veille technologique</a></li>
       </ul>
     </nav>
   </header>
   <main>
-    <section>
-      <div class="container">
-        <div class="section-label">BTS SIO · Épreuve 5</div>
-        <h1>Tableau de synthèse</h1>
-        <p class="intro">Présentation de mes réalisations et des compétences développées au cours de ma formation BTS SIO, option SISR.</p>
-
-        <div class="card e5-identity">
-          <h2>Informations du candidat</h2>
-          <div class="identity-grid">
-            <p><strong>Nom et prénom :</strong> DJEDJE Emmanuel</p>
-            <p><strong>Centre de formation :</strong> IRIS</p>
-            <p><strong>Option :</strong> SISR</p>
-            <p><strong>N° candidat :</strong> Non attribué à ce jour</p>
-            <p><strong>Adresse URL du portfolio :</strong> <a href="https://jeanbrice2k26-rgb.github.io/portfolio-jeanbrice/" target="_blank" rel="noopener">https://jeanbrice2k26-rgb.github.io/portfolio-jeanbrice/</a></p>
-          </div>
+    <section><div class="container">
+      <div class="section-label">BTS SIO · Option SISR</div>
+      <div class="e5-head">
+        <div class="session">SESSION 2026/2027</div>
+        <h1>Tableau de synthèse des réalisations professionnelles</h1>
+        <div class="candidate-lines">
+          <div><strong>NOM et prénom :</strong> DJÉDJÉ JEAN BRICE EMMANUEL ZOGBA</div>
+          <div><strong>N° candidat :</strong> Non attribué à ce jour</div>
+          <div><strong>Centre de formation :</strong> IRIS École Supérieure</div>
+          <div><strong>Option :</strong> ☑ SISR&nbsp;&nbsp; ☐ SLAM</div>
+          <div class="url"><strong>Adresse URL du portfolio :</strong> <a href="https://jeanbrice2k26-rgb.github.io/portfolio-jeanbrice/" target="_blank" rel="noopener">https://jeanbrice2k26-rgb.github.io/portfolio-jeanbrice/</a></div>
         </div>
-
-        <div class="synthesis-heading">
-          <h2>Tableau de synthèse des réalisations professionnelles</h2>
-          <p>Les intitulés des compétences sont conservés. Les cases bleues restent vierges : aucune compétence n'est cochée.</p>
-        </div>
-        <div class="table-scroll" role="region" aria-label="Tableau de synthèse des compétences" tabindex="0">
-          <table class="synthesis-table">
-            <thead><tr>
-              <th class="realisation-col">Réalisations professionnelles</th><th class="period-col">Période</th>
-              <th>Gérer le patrimoine informatique<span class="competency-detail">Recenser les ressources, gérer les sauvegardes et les habilitations.</span></th>
-              <th>Répondre aux incidents et aux demandes d’assistance et d’évolution<span class="competency-detail">Assister les utilisateurs et traiter les incidents.</span></th>
-              <th>Développer la présence en ligne de l’organisation<span class="competency-detail">Valoriser l'image et faire évoluer les services Web.</span></th>
-              <th>Travailler en mode projet<span class="competency-detail">Planifier, organiser et suivre les étapes d'un projet.</span></th>
-              <th>Mettre à disposition des utilisateurs un service informatique<span class="competency-detail">Déployer un service et accompagner les utilisateurs.</span></th>
-              <th>Organiser son développement professionnel<span class="competency-detail">Mettre en place une veille et développer son parcours.</span></th>
-            </tr></thead>
-            <tbody>
-              <tr class="group-row"><th colspan="8">Réalisation en cours de formation</th></tr>
-              <tr><th>Création du site web DJE GROUPE</th><td class="period-cell">Formation</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-              <tr><th>Conception du portfolio numérique</th><td class="period-cell">Formation</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-              <tr class="group-row"><th colspan="8">Réalisation en milieu professionnel</th></tr>
-              <tr><th colspan="8" style="text-align:center;background:#0d1b36;color:#b9c9dc;font-weight:500">Aucune réalisation en milieu professionnel renseignée à ce jour</th></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="e5-section" id="realisations-formation">
-          <h2>Réalisations en cours de formation</h2>
-          <p>Projets réalisés et développés dans le cadre de mon parcours.</p>
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="project-visual"><div class="dje-logo" aria-label="Logo DJE GROUPE">DJE</div></div>
-              <div class="project-copy">
-                <span class="status-pill">Projet réalisé / en évolution</span>
-                <h3>Création du site web DJE GROUPE</h3>
-                <p>Conception d'un site vitrine pour présenter les services, organiser les demandes de contact et structurer l'activité du projet DJE GROUPE.</p>
-                <a class="project-link" href="https://github.com/jeanbrice2k26-rgb/DJE-GROUPE-" target="_blank" rel="noopener">Voir la documentation</a>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="e5-section" id="realisations-professionnelles">
-          <h2>Réalisation en milieu professionnel</h2>
-          <div class="empty-professional">Cette rubrique sera complétée après une première expérience en entreprise.</div>
-        </div>
-
-        <div class="e5-section" id="projet-portfolio">
-          <h2>Projet personnel et professionnel</h2>
-          <p>Conception et développement de mon portfolio numérique dans le cadre du BTS SIO SISR.</p>
-          <div class="project-grid">
-            <article class="project-card">
-              <div class="project-visual">
-                <div class="portfolio-preview" role="img" aria-label="Aperçu graphique du portfolio DJEDJE JEAN BRICE EMMANUEL">
-                  <div class="preview-top"><i class="preview-dot"></i><i class="preview-dot"></i><i class="preview-dot"></i></div>
-                  <div class="preview-body">
-                    <div class="preview-text"><small>PORTFOLIO · BTS SIO SISR</small><strong>DJEDJE JEAN BRICE EMMANUEL</strong><span>Infrastructure · Systèmes · Réseaux · Cybersécurité</span></div>
-                    <img class="preview-photo" src="photo-jean-brice.jpg" alt="Photo de présentation du portfolio">
-                  </div>
-                </div>
-              </div>
-              <div class="project-copy">
-                <span class="status-pill">Projet en cours</span>
-                <h3>Conception du portfolio numérique</h3>
-                <p>Création d'un espace professionnel pour présenter mon parcours, mes compétences, mes projets, mes épreuves et ma veille technologique.</p>
-                <a class="project-link" href="index.html">Voir le détail du projet</a>
-                <a class="project-link secondary" href="index.html">État du projet</a>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="download-area">
-          <h2>Télécharger mon tableau de synthèse PDF</h2>
-          <p>Retrouver une version PDF de mon tableau de synthèse.</p>
-          <a class="download-btn" href="tableau-synthese-DJEJDE-Emmanuel.pdf" download>Télécharger mon tableau de synthèse PDF</a>
-        </div>
-        <p style="text-align:center"><a class="home-btn" href="index.html">Retour à l'accueil</a></p>
       </div>
-    </section>
+      <h2 class="synth-title">Compétences mises en œuvre</h2>
+      <div class="table-note">Le tableau reprend les six domaines de compétences du modèle. Les cases de validation restent vierges : elles seront complétées à partir des activités réellement réalisées.</div>
+      <div class="table-scroll" role="region" aria-label="Tableau de synthèse des compétences" tabindex="0">
+        <table class="synth-table">
+          <thead><tr>
+            <th>Réalisations professionnelles</th><th>Période</th>
+            <th>Gérer le patrimoine informatique<span class="skill-list"><span>• Recenser et identifier les ressources numériques</span><span>• Exploiter des référentiels, normes et standards</span><span>• Vérifier les habilitations et les sauvegardes</span></span></th>
+            <th>Répondre aux incidents et aux demandes<span class="skill-list"><span>• Collecter, suivre et orienter des demandes</span><span>• Traiter les demandes concernant les services réseau et système</span><span>• Traiter les demandes concernant les applications</span></span></th>
+            <th>Développer la présence en ligne<span class="skill-list"><span>• Participer à l’évolution d’un site Web</span><span>• Référencer les services en ligne</span><span>• Valoriser l’image de l’organisation</span></span></th>
+            <th>Travailler en mode projet<span class="skill-list"><span>• Analyser les objectifs et modalités d’organisation</span><span>• Planifier les activités</span><span>• Évaluer les indicateurs de suivi</span></span></th>
+            <th>Mettre à disposition un service informatique<span class="skill-list"><span>• Réaliser les tests d’intégration et d’acceptation</span><span>• Déployer un service</span><span>• Accompagner les utilisateurs</span></span></th>
+            <th>Organiser son développement professionnel<span class="skill-list"><span>• Mettre en œuvre une veille informationnelle</span><span>• Gérer son identité professionnelle</span><span>• Développer son projet professionnel</span></span></th>
+          </tr></thead>
+          <tbody>
+            <tr class="group"><th colspan="8">Réalisations en cours de formation</th></tr>
+            <tr><th>Conception et développement de mon portfolio numérique</th><td class="period">Formation en cours</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr class="group"><th colspan="8">Réalisations en milieu professionnel en cours de première année</th></tr>
+            <tr class="empty"><td colspan="8">Aucune réalisation en milieu professionnel à ce jour.</td></tr>
+            <tr class="group"><th colspan="8">Réalisations en milieu professionnel en cours de seconde année</th></tr>
+            <tr class="empty"><td colspan="8">Aucune réalisation en milieu professionnel à ce jour.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <section class="e5-section" id="realisations-formation">
+        <h2>Réalisation en cours de formation</h2>
+        <p class="e5-intro">Dans le cadre de ma formation BTS SIO option SISR, j’ai conçu et développé un portfolio numérique. Ce projet me permet de présenter mon parcours, mes compétences, mes travaux et ma veille technologique dans un espace web organisé.</p>
+        <article class="project-card">
+          <a class="project-image-link" href="https://jeanbrice2k26-rgb.github.io/portfolio-jeanbrice/" target="_blank" rel="noopener" aria-label="Ouvrir le site portfolio"><img src="photo-jean-brice.jpg" alt="Photo de présentation du portfolio personnel"></a>
+          <div class="project-copy">
+            <span class="status-pill">Réalisation de formation · En évolution</span>
+            <h3>Portfolio numérique – BTS SIO SISR</h3>
+            <p>Un site personnel développé pour structurer et valoriser mes réalisations, mes apprentissages et les éléments de mon parcours de formation.</p>
+            <a class="project-link" href="documentation-portfolio.html">Voir la documentation</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="e5-section" id="realisations-professionnelles">
+        <h2>Réalisations en milieu professionnel</h2>
+        <div class="empty-professional">Je n’ai pas encore effectué de stage ou d’expérience en entreprise. Cette partie sera renseignée lorsque j’aurai des réalisations professionnelles réelles à présenter.</div>
+      </section>
+
+      <section class="e5-section" id="projet-personnel">
+        <h2>Projet personnel</h2>
+        <p class="e5-intro">En complément de ma formation, je développe un projet web personnel afin de mettre en pratique les bases du développement web et de présenter un travail concret. L’aperçu ci-dessous ouvre directement le site ; le bouton permet de consulter la présentation détaillée du projet.</p>
+        <article class="project-card">
+          <a class="project-image-link" href="https://jeanbrice2k26-rgb.github.io/DJE-GROUPE-/" target="_blank" rel="noopener" aria-label="Ouvrir le site du projet personnel DJE GROUPE"><img src="photo-jean-brice.jpg" alt="Visuel du projet personnel de développement web"></a>
+          <div class="project-copy">
+            <span class="status-pill">Projet personnel · Site web</span>
+            <h3>Développement web – Site de présentation de services</h3>
+            <p>Conception d’un site web personnel pour organiser la présentation d’un projet, mettre en avant des services et proposer un parcours de contact clair aux visiteurs.</p>
+            <a class="project-link" href="details-projet-personnel.html">Détail du projet</a>
+          </div>
+        </article>
+      </section>
+
+      <div class="download-area">
+        <h2>Télécharger mon tableau de synthèse PDF</h2>
+        <p>Consulter ou conserver la version PDF du tableau de synthèse.</p>
+        <a class="download-btn" href="tableau-synthese-DJEJDE-Emmanuel.pdf" download>Télécharger le tableau de synthèse PDF</a>
+      </div>
+      <p style="text-align:center"><a class="home-btn" href="index.html">Retour à l’accueil</a></p>
+    </div></section>
   </main>
-  <footer><div class="container">© 2026 DJEDJE JEAN BRICE EMMANUEL · Portfolio personnel</div></footer>
+  <footer><div class="container">© 2026 DJÉDJÉ JEAN BRICE EMMANUEL ZOGBA · Portfolio personnel</div></footer>
 </body>
 </html>
