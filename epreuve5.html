@@ -6,37 +6,42 @@
   <meta name="description" content="Portfolio de DJEDJE JEAN BRICE EMMANUEL, étudiant en BTS SIO option SISR.">
   <title>DJEDJE JEAN BRICE EMMANUEL | Épreuve 5</title>
   <link rel="stylesheet" href="styles.css">
-<style>
+  <style>
     .synthesis-identity { margin-top: 26px; border-top: 3px solid var(--gold); }
     .synthesis-identity h2 { color: var(--gold-light); font-size: 1.35rem; margin: 0 0 16px; }
-    .identity-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 24px; }
-    .identity-grid p { margin: 0; color: var(--muted); overflow-wrap: anywhere; }
-    .identity-grid strong { color: var(--ink); }
-    .blank-field { display: inline-block; min-width: 100px; border-bottom: 1px solid #afbed4; height: 1em; vertical-align: baseline; }
-    .synthesis-heading { margin: 34px 0 16px; }
-    .synthesis-heading h2 { color: var(--gold-light); font-size: 1.55rem; margin: 0 0 8px; }
-    .synthesis-heading p { color: var(--muted); margin: 0; }
-    .table-scroll { overflow-x: auto; border: 1px solid #d4ad5570; border-radius: 12px; background: #0b1430; }
-    .synthesis-table { width: 100%; min-width: 1120px; border-collapse: collapse; table-layout: fixed; }
-    .synthesis-table th, .synthesis-table td { border: 1px solid #d4ad5570; padding: 12px 10px; text-align: center; vertical-align: middle; }
-    .synthesis-table thead th { background: linear-gradient(145deg, #17345b, #10264a); color: var(--gold-light); font-size: .88rem; line-height: 1.4; }
-    .synthesis-table .realisation-col { width: 230px; }
-    .synthesis-table tbody th { color: var(--ink); text-align: left; background: #142844; font-size: .88rem; }
-    .synthesis-table .group-row th { text-align: center; color: #0b1430; background: var(--gold-light); font-size: .9rem; letter-spacing: .02em; }
-    .synthesis-table .blank-row th { height: 58px; color: var(--muted); font-weight: 500; }
-    .synthesis-table .blank-row td { height: 58px; background: #0d1b36; }
-    @media (max-width: 700px) { .identity-grid { grid-template-columns: 1fr; } }
-</style>
+    .identity-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 24px; }
+    .identity-grid p { margin:0; color:var(--muted); overflow-wrap:anywhere; }
+    .identity-grid strong { color:var(--ink); }
+    .identity-grid a { color:var(--gold-light); overflow-wrap:anywhere; }
+    .synthesis-heading { margin:34px 0 16px; }
+    .synthesis-heading h2 { color:var(--gold-light); font-size:1.55rem; margin:0 0 8px; }
+    .synthesis-heading p { color:var(--muted); margin:0; }
+    .table-scroll { overflow-x:auto; border:1px solid #d4ad5570; border-radius:12px; background:#0b1430; }
+    .synthesis-table { width:100%; min-width:1250px; border-collapse:collapse; table-layout:fixed; }
+    .synthesis-table th,.synthesis-table td { border:1px solid #a9c7eb; padding:10px 8px; text-align:center; vertical-align:middle; }
+    .synthesis-table thead th { background:linear-gradient(145deg,#17345b,#10264a); color:#f2d58a; font-size:.82rem; line-height:1.35; }
+    .synthesis-table thead .realisation-col { width:260px; }
+    .synthesis-table thead .period-col { width:105px; }
+    .synthesis-table .competency-detail { display:block; margin-top:8px; color:#d5e5f7; font-size:.69rem; font-weight:400; line-height:1.35; text-align:left; }
+    .synthesis-table tbody th { color:#f4f7fc; text-align:left; background:#142844; font-size:.84rem; }
+    .synthesis-table tbody td { height:48px; background:#163b68; }
+    .synthesis-table .period-cell { background:#102744; color:#dce9f8; font-size:.8rem; }
+    .synthesis-table .group-row th { text-align:center; color:#0b1430; background:#e4c477; font-size:.9rem; letter-spacing:.02em; }
+    .synthesis-table .empty-row th { color:#b9c9dc; font-weight:500; }
+    .synthesis-note { margin-top:12px; color:var(--muted); font-size:.88rem; }
+    @media(max-width:700px){.identity-grid{grid-template-columns:1fr}}
+  </style>
 </head>
 <body>
   <header>
     <nav class="container" aria-label="Navigation principale">
       <a class="brand" href="index.html">DJEDJE JEAN BRICE EMMANUEL <span>BTS SIO SISR</span></a>
-      <ul>      <li><a href="index.html">Accueil</a></li>
-      <li><a href="epreuve5.html">Épreuve 5</a></li>
-      <li><a href="epreuve6.html">Épreuve 6</a></li>
-      <li><a href="entreprise.html">Entreprise</a></li>
-      <li><a href="veille-technologique.html">Veille technologique</a></li>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="epreuve5.html">Épreuve 5</a></li>
+        <li><a href="epreuve6.html">Épreuve 6</a></li>
+        <li><a href="entreprise.html">Entreprise</a></li>
+        <li><a href="veille-technologique.html">Veille technologique</a></li>
       </ul>
     </nav>
   </header>
@@ -52,50 +57,47 @@
           <div class="identity-grid">
             <p><strong>NOM et prénom :</strong> DJEDJE Emmanuel</p>
             <p><strong>Centre de formation :</strong> IRIS</p>
-            <p><strong>Option :</strong> <span class="blank-field"></span></p>
-            <p><strong>Adresse URL du portfolio :</strong> <span class="blank-field"></span></p>
+            <p><strong>Option :</strong> SISR</p>
+            <p><strong>N° candidat :</strong> Non attribué à ce jour</p>
+            <p><strong>Adresse URL du portfolio :</strong> <a href="https://jeanbrice2k26-rgb.github.io/portfolio-jeanbrice/" target="_blank" rel="noopener">https://jeanbrice2k26-rgb.github.io/portfolio-jeanbrice/</a></p>
           </div>
         </div>
 
         <div class="synthesis-heading">
           <h2>Tableau de synthèse des réalisations professionnelles</h2>
-          <p>Les compétences sont présentées comme dans le modèle fourni. Les cases restent volontairement vierges.</p>
+          <p>Structure et intitulés des compétences repris du modèle fourni. Les cases de compétences sont bleues et restent vierges : aucune validation n'est cochée.</p>
         </div>
 
         <div class="table-scroll" role="region" aria-label="Tableau de synthèse des compétences" tabindex="0">
           <table class="synthesis-table">
             <thead>
               <tr>
-                <th scope="col" class="realisation-col">Réalisations professionnelles / Période</th>
-                <th scope="col">Gérer le patrimoine informatique</th>
-                <th scope="col">Répondre aux incidents et aux demandes d’assistance et d’évolution</th>
-                <th scope="col">Développer la présence en ligne de l’organisation</th>
-                <th scope="col">Travailler en mode projet</th>
-                <th scope="col">Mettre à disposition des utilisateurs un service informatique</th>
-                <th scope="col">Organiser son développement professionnel</th>
+                <th scope="col" class="realisation-col">Réalisations professionnelles</th>
+                <th scope="col" class="period-col">Période</th>
+                <th scope="col">Gérer le patrimoine informatique<span class="competency-detail">Recenser les ressources numériques, gérer les sauvegardes et les habilitations, vérifier la continuité et les règles d'utilisation.</span></th>
+                <th scope="col">Répondre aux incidents et aux demandes d’assistance et d’évolution<span class="competency-detail">Collecter et traiter les demandes, assister les utilisateurs et résoudre les incidents système, réseau et applicatifs.</span></th>
+                <th scope="col">Développer la présence en ligne de l’organisation<span class="competency-detail">Valoriser l'image de l'organisation, référencer ses services en ligne et faire évoluer un site Web.</span></th>
+                <th scope="col">Travailler en mode projet<span class="competency-detail">Analyser les objectifs, planifier les activités, suivre les indicateurs et réaliser les tests.</span></th>
+                <th scope="col">Mettre à disposition des utilisateurs un service informatique<span class="competency-detail">Réaliser les tests, déployer un service et accompagner les utilisateurs.</span></th>
+                <th scope="col">Organiser son développement professionnel<span class="competency-detail">Mettre en place une veille, gérer son identité professionnelle et développer son projet professionnel.</span></th>
               </tr>
             </thead>
             <tbody>
-              <tr class="group-row"><th colspan="7" scope="rowgroup">Réalisation en cours de formation</th></tr>
-              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-              <tr class="group-row"><th colspan="7" scope="rowgroup">Réalisations en milieu professionnel en cours de première année</th></tr>
-              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-              <tr class="group-row"><th colspan="7" scope="rowgroup">Réalisations en milieu professionnel en cours de seconde année</th></tr>
-              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-              <tr class="blank-row"><th scope="row">Réalisation / Période</th><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr class="group-row"><th colspan="8" scope="rowgroup">Réalisation en cours de formation</th></tr>
+              <tr><th scope="row">Création et amélioration du portfolio professionnel</th><td class="period-cell">En cours de formation</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr><th scope="row">Mise en place d'une veille technologique sur l'intelligence artificielle et la cybersécurité</th><td class="period-cell">En cours de formation</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr><th scope="row">Structuration et présentation des compétences dans le tableau de synthèse E5</th><td class="period-cell">En cours de formation</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr class="group-row"><th colspan="8" scope="rowgroup">Réalisations en milieu professionnel en cours de première année</th></tr>
+              <tr class="empty-row"><th scope="row">À compléter avec les réalisations effectuées en stage</th><td class="period-cell">À renseigner</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+              <tr class="group-row"><th colspan="8" scope="rowgroup">Réalisations en milieu professionnel en cours de seconde année</th></tr>
+              <tr class="empty-row"><th scope="row">À compléter avec les réalisations effectuées en stage</th><td class="period-cell">À renseigner</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
             </tbody>
           </table>
         </div>
+        <p class="synthesis-note">Les cases bleues sont volontairement laissées sans coche. Elles pourront être renseignées lorsque les compétences auront été effectivement mobilisées et validées.</p>
       </div>
     </section>
   </main>
   <footer><div class="container">© 2026 DJEDJE JEAN BRICE EMMANUEL · Portfolio personnel</div></footer>
 </body>
 </html>
-
-
-
-
-
