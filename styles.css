@@ -759,3 +759,29 @@ nav a:not(.brand):hover { color: #e8c98f; }
   .hero-showcase .profile-photo { animation: none; transition: none; }
   .quick-card { transition: none; }
 }
+
+
+/* Ajustement global du beige et du contraste — toutes les rubriques */
+:root {
+  --royal-beige: #CFC1A8;
+  --cream: #F1E9DC;
+  --royal-gold: #89683E;
+  --gold-light: #D9C49E;
+  --body-text: #1D2B3A;
+  --soft-text: #3F4947;
+}
+body { background-color: var(--royal-beige) !important; color: var(--body-text) !important; }
+main > section:not(.hero) { background-color: var(--royal-beige) !important; }
+main > section.section-alt { background: linear-gradient(135deg,#26364A,#17283B) !important; }
+h2, .section-title, .section-label { color: var(--royal-gold) !important; }
+.section-alt h2, .section-alt .section-title, .section-alt .section-label { color: var(--gold-light) !important; }
+.intro, .e5-intro { color: #39443F !important; }
+.section-alt .intro, .section-alt .e5-intro { color: #E5DED3 !important; }
+.about-card, .resume-card, .coordinate-card { background: #C5B69C !important; }
+.about-card p, .resume-card p, .coordinate-card p { color: #273640 !important; }
+.profile-facts span { background: #BFAF94 !important; color: #1D2B3A !important; }
+.project-card, .e5-section .project-card { background: #26364A !important; color: #F1E9DC !important; }
+.project-card p { color: #F0E9DE !important; }
+.project-card h3 { color: #D9C49E !important; }
+.project-link { color: #F1E9DC !important; background: #17283B !important; border-color: #D9C49E !important; }
+.project-link:hover { color: #17283B !important; background: #D9C49E !important; }
