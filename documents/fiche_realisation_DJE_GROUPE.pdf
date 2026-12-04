@@ -1,0 +1,426 @@
+%PDF-1.4
+%ASCII
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 992 >>
+stream
+BT
+/F2 16 Tf
+50 790 Td
+(Fiche de realisation - Projet personnel DJE GROUPE) Tj
+/F1 9 Tf
+0 -28 Td
+(BTS SIO - Option SISR - Session 2026) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Identification) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Realisation) Tj
+0 -15 Td
+(personnelle) Tj
+0 -15 Td
+(-) Tj
+0 -15 Td
+(Projet) Tj
+0 -15 Td
+(DJE) Tj
+0 -15 Td
+(GROUPE) Tj
+0 -15 Td
+(-) Tj
+0 -15 Td
+(Conception) Tj
+0 -15 Td
+(et) Tj
+0 -15 Td
+(developpement) Tj
+0 -15 Td
+(web.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Contexte) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Initiative) Tj
+0 -15 Td
+(personnelle) Tj
+0 -15 Td
+(visant) Tj
+0 -15 Td
+(a) Tj
+0 -15 Td
+(construire) Tj
+0 -15 Td
+(une) Tj
+0 -15 Td
+(identite) Tj
+0 -15 Td
+(numerique) Tj
+0 -15 Td
+(et) Tj
+0 -15 Td
+(a) Tj
+0 -15 Td
+(presenter) Tj
+0 -15 Td
+(une) Tj
+0 -15 Td
+(activite) Tj
+0 -15 Td
+(de) Tj
+0 -15 Td
+(services) Tj
+0 -15 Td
+(au) Tj
+0 -15 Td
+(moyen) Tj
+0 -15 Td
+(d'un) Tj
+0 -15 Td
+(site) Tj
+0 -15 Td
+(web.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Travaux documentes) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Reflexion) Tj
+0 -15 Td
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 923 >>
+stream
+BT
+/F2 16 Tf
+50 790 Td
+(sur) Tj
+/F1 9 Tf
+0 -28 Td
+(l'identite) Tj
+0 -15 Td
+(visuelle) Tj
+0 -15 Td
+(et) Tj
+0 -15 Td
+(les) Tj
+0 -15 Td
+(contenus.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Organisation) Tj
+0 -15 Td
+(des) Tj
+0 -15 Td
+(informations) Tj
+0 -15 Td
+(en) Tj
+0 -15 Td
+(plusieurs) Tj
+0 -15 Td
+(pages.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Creation) Tj
+0 -15 Td
+(de) Tj
+0 -15 Td
+(pages) Tj
+0 -15 Td
+(de) Tj
+0 -15 Td
+(presentation,) Tj
+0 -15 Td
+(de) Tj
+0 -15 Td
+(services,) Tj
+0 -15 Td
+(de) Tj
+0 -15 Td
+(realisations,) Tj
+0 -15 Td
+(de) Tj
+0 -15 Td
+(tarifs) Tj
+0 -15 Td
+(et) Tj
+0 -15 Td
+(de) Tj
+0 -15 Td
+(contact.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Integration) Tj
+0 -15 Td
+(des) Tj
+0 -15 Td
+(contenus,) Tj
+0 -15 Td
+(cartes) Tj
+0 -15 Td
+(et) Tj
+0 -15 Td
+(formulaires) Tj
+0 -15 Td
+(cote) Tj
+0 -15 Td
+(interface.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Verification) Tj
+0 -15 Td
+(prevue) Tj
+0 -15 Td
+(de) Tj
+0 -15 Td
+(la) Tj
+0 -15 Td
+(navigation,) Tj
+0 -15 Td
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 951 >>
+stream
+BT
+/F2 16 Tf
+50 790 Td
+(des) Tj
+/F1 9 Tf
+0 -28 Td
+(liens) Tj
+0 -15 Td
+(et) Tj
+0 -15 Td
+(de) Tj
+0 -15 Td
+(l'affichage) Tj
+0 -15 Td
+(sur) Tj
+0 -15 Td
+(plusieurs) Tj
+0 -15 Td
+(tailles) Tj
+0 -15 Td
+(d'ecran.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Environnement technique) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(HTML,) Tj
+0 -15 Td
+(CSS,) Tj
+0 -15 Td
+(JavaScript,) Tj
+0 -15 Td
+(Visual) Tj
+0 -15 Td
+(Studio) Tj
+0 -15 Td
+(Code,) Tj
+0 -15 Td
+(GitHub) Tj
+0 -15 Td
+(et) Tj
+0 -15 Td
+(GitHub) Tj
+0 -15 Td
+(Pages.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Competences mobilisees) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Structuration) Tj
+0 -15 Td
+(d'un) Tj
+0 -15 Td
+(site) Tj
+0 -15 Td
+(multi-pages,) Tj
+0 -15 Td
+(integration) Tj
+0 -15 Td
+(web,) Tj
+0 -15 Td
+(conception) Tj
+0 -15 Td
+(d'une) Tj
+0 -15 Td
+(identite) Tj
+0 -15 Td
+(visuelle,) Tj
+0 -15 Td
+(organisation) Tj
+0 -15 Td
+(des) Tj
+0 -15 Td
+(fichiers) Tj
+0 -15 Td
+(et) Tj
+0 -15 Td
+(prise) Tj
+0 -15 Td
+(en) Tj
+0 -15 Td
+(compte) Tj
+0 -15 Td
+(du) Tj
+0 -15 Td
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 951 >>
+stream
+BT
+/F2 16 Tf
+50 790 Td
+(responsive) Tj
+/F1 9 Tf
+0 -28 Td
+(design.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Limites et preuves) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Projet) Tj
+0 -15 Td
+(personnel,) Tj
+0 -15 Td
+(non) Tj
+0 -15 Td
+(realise) Tj
+0 -15 Td
+(pour) Tj
+0 -15 Td
+(un) Tj
+0 -15 Td
+(client.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Les) Tj
+0 -15 Td
+(fonctions) Tj
+0 -15 Td
+(necessitant) Tj
+0 -15 Td
+(des) Tj
+0 -15 Td
+(services) Tj
+0 -15 Td
+(externes) Tj
+0 -15 Td
+(ou) Tj
+0 -15 Td
+(un) Tj
+0 -15 Td
+(traitement) Tj
+0 -15 Td
+(serveur) Tj
+0 -15 Td
+(ne) Tj
+0 -15 Td
+(sont) Tj
+0 -15 Td
+(pas) Tj
+0 -15 Td
+(declarees) Tj
+0 -15 Td
+(operationnelles) Tj
+0 -15 Td
+(sans) Tj
+0 -15 Td
+(configuration) Tj
+0 -15 Td
+(et) Tj
+0 -15 Td
+(tests.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Site) Tj
+0 -15 Td
+(:) Tj
+0 -15 Td
+(https://jeanbrice2k26-rgb.github.io/DJE-GROUPE-/) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Depot) Tj
+0 -15 Td
+(:) Tj
+0 -15 Td
+(https://github.com/jeanbrice2k26-rgb/DJE-GROUPE-) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000016 00000 n 
+0000000065 00000 n 
+0000000141 00000 n 
+0000000211 00000 n 
+0000000286 00000 n 
+0000000422 00000 n 
+0000001465 00000 n 
+0000001601 00000 n 
+0000002575 00000 n 
+0000002712 00000 n 
+0000003715 00000 n 
+0000003853 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+4856
+%%EOF
