@@ -73,9 +73,20 @@
       .synth-table thead .competence-head th:nth-child(2){width:7%}
     }
 
+  
+    /* Contraste renforcé sur Épreuve 5 uniquement */
+    body.page-e5{background:#B7A98F!important;color:#26364A!important}
+    body.page-e5 main{background:#B7A98F!important}
+    body.page-e5 main>.e5-wrap{background:#B7A98F!important}
+    body.page-e5 .e5-intro,
+    body.page-e5 .table-help,
+    body.page-e5 .projects-lead{color:#26364A!important}
+    body.page-e5 .projects-area>h2{color:#76572F!important}
+    @media(prefers-reduced-motion:reduce){body.page-e5 .project-art *{animation:none!important}}
+
   </style>
 </head>
-<body>
+<body class="page-e5">
   <header>
     <nav class="container" aria-label="Navigation principale">
       <a class="brand" href="index.html">DJÉDJÉ JEAN BRICE EMMANUEL <span>BTS SIO SISR</span></a>
