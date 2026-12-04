@@ -1,28 +1,130 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Documentation du portfolio | BTS SIO SISR</title><link rel="stylesheet" href="styles.css">
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documentation de réalisation du portfolio | BTS SIO SISR</title>
+<link rel="stylesheet" href="styles.css">
 <style>
-.detail-wrap{max-width:1000px;margin:auto}.detail-hero{margin:28px 0;padding:30px;border:1px solid #d4ad5570;border-top:3px solid var(--gold);border-radius:16px;background:linear-gradient(145deg,#142844,#0b1430)}.detail-hero h1,.detail-section h2{color:var(--gold-light)}.detail-hero p,.detail-section p,.detail-section li{color:var(--muted);line-height:1.75}.detail-section{margin:28px 0;padding:24px;border:1px solid #d4ad5545;border-radius:14px;background:#0b143080}.detail-section h2{margin-top:0}.detail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.detail-item{padding:16px;border:1px solid #d4ad5545;border-radius:12px;background:#142844}.detail-item h3{color:var(--gold-light);margin-top:0}.detail-item p{margin-bottom:0}.detail-actions{margin:28px 0}.detail-btn{display:inline-block;margin:6px;padding:12px 18px;border-radius:999px;background:linear-gradient(135deg,#f2d58a,#bd9144);color:#10182b;text-decoration:none;font-weight:800}.detail-btn.alt{background:#17345b;color:#f2d58a;border:1px solid #d4ad55}
-</style></head><body>
+.documentation{max-width:980px;margin:0 auto}
+.doc-heading{padding:42px 38px;margin:28px 0 24px;border-radius:20px;background:linear-gradient(125deg,#17283B,#263F50);border:1px solid #B08D5770;box-shadow:0 18px 42px #17283b25}
+.doc-heading .kicker{color:#D9C49E;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+.doc-heading h1{color:#F1E9DC!important;font-size:clamp(2rem,4vw,3rem);margin:10px 0}
+.doc-heading p{color:#E7E0D5;max-width:780px}
+.doc-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.doc-meta span{padding:7px 12px;border:1px solid #D9C49E66;border-radius:30px;color:#F1E9DC;font-size:.84rem}
+.doc-content{padding:30px 34px;margin:18px 0;border-left:4px solid #89683E;border-radius:12px;background:#C5B69C;color:#1D2B3A;box-shadow:0 10px 28px #17283b12}
+.doc-content h2{color:#76562F!important;margin:0 0 14px;font-size:1.35rem}
+.doc-content h3{color:#26364A;margin:20px 0 7px;font-size:1rem}
+.doc-content p,.doc-content li{color:#293A43;line-height:1.8}
+.doc-content ul,.doc-content ol{padding-left:22px}
+.doc-content code{padding:2px 6px;border-radius:5px;background:#B6A587;color:#17283B;font-size:.9em}
+.doc-table{width:100%;border-collapse:collapse;margin:15px 0;background:#D8CBB5}
+.doc-table th,.doc-table td{padding:11px 13px;border:1px solid #A99879;text-align:left;vertical-align:top;color:#26364A}
+.doc-table th{background:#26364A;color:#F1E9DC}
+.doc-callout{padding:16px 18px;border-radius:10px;background:#26364A;color:#F1E9DC;margin-top:15px}
+.doc-callout strong{color:#D9C49E}
+.doc-footer{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+.doc-button{display:inline-block;padding:12px 19px;border-radius:30px;background:#26364A;color:#F1E9DC;text-decoration:none;border:1px solid #89683E;font-weight:700}
+.doc-button:hover{background:#89683E;color:#fff}
+@media(max-width:650px){.doc-heading{padding:28px 22px}.doc-content{padding:22px 18px}.doc-table{font-size:.86rem}}
+</style>
+</head>
+<body>
 <header><nav class="container" aria-label="Navigation principale"><a class="brand" href="index.html">DJÉDJÉ JEAN BRICE EMMANUEL <span>BTS SIO SISR</span></a><ul><li><a href="index.html">Accueil</a></li><li><a href="epreuve5.html">Épreuve 5</a></li><li><a href="epreuve6.html">Épreuve 6</a></li><li><a href="entreprise.html">Entreprise</a></li><li><a href="veille-technologique.html">Veille technologique</a></li></ul></nav></header>
-<main><section><div class="container detail-wrap">
-<div class="section-label">BTS SIO · Réalisation en cours de formation</div>
-<div class="detail-hero"><p class="section-label">DOCUMENTATION DU PROJET</p><h1>Conception et développement de mon portfolio numérique</h1><p>Ce projet consiste à concevoir un site personnel qui rassemble les informations essentielles de mon parcours en BTS SIO, option SISR. Il sert de support de présentation et permet de retrouver mes travaux, mes compétences, mes épreuves et ma veille technologique dans une interface cohérente.</p><p>Le portfolio est développé progressivement : les pages sont organisées par rubrique et les contenus peuvent être enrichis au fur et à mesure de la formation. L’objectif est de disposer d’un support clair, consultable en ligne et adapté à une présentation auprès d’un enseignant ou d’un recruteur.</p></div>
-<div class="detail-section"><h2>Aperçu du projet</h2><p>Le site comprend une page d’accueil qui présente mon profil, ainsi que des pages dédiées aux épreuves, à l’entreprise et à la veille technologique. La navigation permet de passer d’une rubrique à l’autre sans perdre le fil de la présentation. Le style graphique reprend une identité sombre avec des accents dorés, tout en conservant une lecture confortable.</p><p>Le portfolio est hébergé sur GitHub Pages. Les fichiers HTML et CSS sont versionnés dans un dépôt GitHub, ce qui facilite le suivi des modifications et la mise à jour du site.</p></div>
-<div class="detail-section"><h2>Fonctionnalités principales</h2><div class="detail-grid">
-<div class="detail-item"><h3>Présentation du profil</h3><p>Informations de formation, parcours, compétences et coordonnées professionnelles.</p></div>
-<div class="detail-item"><h3>Navigation par rubrique</h3><p>Accès aux pages Accueil, Épreuve 5, Épreuve 6, Entreprise et Veille technologique.</p></div>
-<div class="detail-item"><h3>Valorisation des travaux</h3><p>Présentation des réalisations, des projets et des documents associés.</p></div>
-<div class="detail-item"><h3>Veille technologique</h3><p>Organisation de thèmes, de sous-thèmes et de sources documentaires.</p></div>
-<div class="detail-item"><h3>Accès en ligne</h3><p>Publication du site avec GitHub Pages et gestion du code source avec GitHub.</p></div>
-<div class="detail-item"><h3>Adaptation aux écrans</h3><p>Mise en page pensée pour rester consultable sur ordinateur, tablette et téléphone.</p></div>
-</div></div>
-<div class="detail-section"><h2>Défis techniques rencontrés</h2><ul><li>Structurer les pages et les liens de navigation pour rendre le parcours de consultation simple.</li><li>Conserver une identité graphique homogène entre les différentes rubriques.</li><li>Adapter les blocs de contenu et les tableaux aux petits écrans.</li><li>Organiser les fichiers du dépôt et vérifier les chemins des images, documents et pages.</li><li>Mettre à jour le site sans écraser les autres fichiers du projet.</li></ul></div>
-<div class="detail-section"><h2>Informations techniques</h2><div class="detail-grid">
-<div class="detail-item"><h3>Technologies</h3><p>HTML5 et CSS3, avec des éléments JavaScript selon les interactions utilisées.</p></div>
-<div class="detail-item"><h3>Outils</h3><p>Visual Studio Code pour l’édition et GitHub pour le dépôt et le suivi des versions.</p></div>
-<div class="detail-item"><h3>Hébergement</h3><p>GitHub Pages pour rendre le portfolio accessible en ligne.</p></div>
-<div class="detail-item"><h3>Contexte</h3><p>Projet réalisé et enrichi dans le cadre du BTS SIO, option SISR.</p></div>
-</div></div>
-<div class="detail-section"><h2>Ressources</h2><ul><li><a href="https://github.com/jeanbrice2k26-rgb/portfolio-jeanbrice" target="_blank" rel="noopener">Dépôt GitHub du portfolio</a></li><li><a href="https://jeanbrice2k26-rgb.github.io/portfolio-jeanbrice/" target="_blank" rel="noopener">Consulter le portfolio en ligne</a></li><li><a href="https://developer.mozilla.org/fr/docs/Web/HTML" target="_blank" rel="noopener">Documentation HTML – MDN</a></li><li><a href="https://developer.mozilla.org/fr/docs/Web/CSS" target="_blank" rel="noopener">Documentation CSS – MDN</a></li></ul></div>
-<div class="detail-actions"><a class="detail-btn" href="https://jeanbrice2k26-rgb.github.io/portfolio-jeanbrice/" target="_blank" rel="noopener">Voir le portfolio en ligne</a><a class="detail-btn alt" href="epreuve5.html">Retour au tableau de synthèse</a></div>
-</div></section></main><footer><div class="container">© 2026 DJÉDJÉ JEAN BRICE EMMANUEL ZOGBA · Portfolio personnel</div></footer></body></html>
+<main><section><div class="container documentation">
+<div class="doc-heading">
+<div class="kicker">Documentation technique et démarche de réalisation</div>
+<h1>Conception et réalisation de mon portfolio numérique</h1>
+<p>Ce document explique concrètement comment le portfolio a été pensé, organisé, développé, publié et vérifié dans le cadre de ma formation en BTS SIO, option SISR. Il présente la démarche de travail et les choix techniques réalisés, sans confondre ce projet de formation avec mon projet personnel DJE GROUPE.</p>
+<div class="doc-meta"><span>BTS SIO · SISR</span><span>Projet réalisé en formation</span><span>HTML · CSS · GitHub Pages</span></div>
+</div>
+
+<article class="doc-content">
+<h2>1. Contexte et objectif</h2>
+<p>Le portfolio est un site web personnel conçu pour centraliser et présenter mon parcours de formation, mes compétences, mes travaux, les éléments liés aux épreuves et ma veille technologique. Il doit permettre à un enseignant ou à un recruteur de retrouver rapidement les informations utiles.</p>
+<p>L’objectif est de disposer d’un support clair, accessible en ligne et évolutif. Le site est enrichi progressivement au fil de la formation : les contenus peuvent être corrigés, complétés et réorganisés lorsque de nouvelles réalisations sont disponibles.</p>
+</article>
+
+<article class="doc-content">
+<h2>2. Analyse du besoin et organisation</h2>
+<p>Avant le développement, le contenu a été réparti en pages correspondant aux grands sujets du portfolio. Cette organisation évite de placer toutes les informations sur une seule page et facilite la navigation.</p>
+<table class="doc-table"><thead><tr><th>Page</th><th>Rôle dans le portfolio</th></tr></thead><tbody>
+<tr><td>Accueil</td><td>Présenter mon profil, mon parcours et donner accès aux rubriques principales.</td></tr>
+<tr><td>Épreuve 5</td><td>Présenter le tableau de synthèse et les réalisations disponibles.</td></tr>
+<tr><td>Épreuve 6</td><td>Réserver un espace aux éléments liés à cette épreuve.</td></tr>
+<tr><td>Entreprise</td><td>Présenter les informations relatives au contexte professionnel lorsqu’elles seront disponibles.</td></tr>
+<tr><td>Veille technologique</td><td>Présenter les thèmes suivis, les sous-thèmes, les synthèses et les sources.</td></tr>
+</tbody></table>
+<p>La navigation commune est reprise sur les différentes pages afin de conserver des repères identiques pour le visiteur.</p>
+</article>
+
+<article class="doc-content">
+<h2>3. Conception de l’interface</h2>
+<p>La conception repose sur une identité visuelle cohérente : bleu nuit pour structurer l’interface, beige champagne et doré pour les accents, et vert sauge pour certains détails. Les contrastes ont été ajustés afin de préserver la lisibilité des textes et des boutons.</p>
+<h3>Principes retenus</h3>
+<ul><li>Hiérarchiser les titres et les paragraphes pour faciliter la lecture.</li><li>Utiliser des cartes pour distinguer les compétences et les réalisations.</li><li>Conserver une navigation cohérente entre les pages.</li><li>Prévoir une adaptation aux écrans d’ordinateur, de tablette et de téléphone.</li><li>Ajouter des animations légères sans gêner la consultation du contenu.</li></ul>
+</article>
+
+<article class="doc-content">
+<h2>4. Environnement technique et outils</h2>
+<table class="doc-table"><thead><tr><th>Technologie / outil</th><th>Utilisation dans le projet</th></tr></thead><tbody>
+<tr><td>HTML5</td><td>Créer la structure des pages, les titres, les sections, les tableaux, les liens et les contenus.</td></tr>
+<tr><td>CSS3</td><td>Définir les couleurs, les espacements, les cartes, la mise en page responsive et les animations.</td></tr>
+<tr><td>JavaScript</td><td>Utilisé uniquement lorsque des interactions de l’interface le nécessitent.</td></tr>
+<tr><td>Visual Studio Code</td><td>Éditer et organiser les fichiers du site.</td></tr>
+<tr><td>GitHub</td><td>Héberger le dépôt de code et conserver l’historique des modifications.</td></tr>
+<tr><td>GitHub Pages</td><td>Publier les pages web statiques à partir du dépôt.</td></tr>
+</tbody></table>
+<p>Le site repose principalement sur des pages HTML reliées à une feuille de styles commune, <code>styles.css</code>. Cette organisation permet de partager les règles de présentation entre les différentes rubriques.</p>
+</article>
+
+<article class="doc-content">
+<h2>5. Étapes de réalisation</h2>
+<ol>
+<li><strong>Préparation :</strong> définition des rubriques et des informations à présenter.</li>
+<li><strong>Structure :</strong> création des pages HTML et mise en place des liens de navigation.</li>
+<li><strong>Présentation :</strong> création de la feuille CSS commune, des couleurs, des cartes et des mises en page.</li>
+<li><strong>Intégration :</strong> ajout des textes, images, documents et liens utiles.</li>
+<li><strong>Amélioration :</strong> ajustement des espacements, des contrastes, des animations et de l’affichage mobile.</li>
+<li><strong>Publication :</strong> enregistrement des fichiers dans le dépôt GitHub et mise à jour du site avec GitHub Pages.</li>
+</ol>
+</article>
+
+<article class="doc-content">
+<h2>6. Organisation des fichiers</h2>
+<p>Les pages principales sont conservées à la racine du dépôt afin de rendre les chemins simples à comprendre et à maintenir.</p>
+<table class="doc-table"><thead><tr><th>Fichier</th><th>Fonction</th></tr></thead><tbody>
+<tr><td><code>index.html</code></td><td>Page d’accueil du portfolio.</td></tr>
+<tr><td><code>epreuve5.html</code></td><td>Tableau de synthèse et présentation des réalisations.</td></tr>
+<tr><td><code>epreuve6.html</code></td><td>Page consacrée à l’épreuve 6.</td></tr>
+<tr><td><code>veille-technologique.html</code></td><td>Contenu de la veille technologique.</td></tr>
+<tr><td><code>documentation-portfolio.html</code></td><td>Présente la démarche de conception et de réalisation du portfolio.</td></tr>
+<tr><td><code>styles.css</code></td><td>Règles de présentation partagées par les pages.</td></tr>
+<tr><td>Images et PDF</td><td>Ressources visuelles et document de synthèse associés au site.</td></tr>
+</tbody></table>
+</article>
+
+<article class="doc-content">
+<h2>7. Publication et mise à jour</h2>
+<p>Le code source est conservé dans le dépôt GitHub <strong>portfolio-jeanbrice</strong>. Les fichiers sont enregistrés dans la branche principale <code>main</code>. GitHub Pages permet de publier les pages statiques du dépôt.</p>
+<p>Lors d’une modification, le fichier concerné est mis à jour dans le dépôt. La publication peut ensuite être consultée à l’adresse du portfolio. Après chaque mise à jour importante, il est nécessaire de vérifier les pages et les liens depuis le navigateur.</p>
+<div class="doc-callout"><strong>Point de vigilance :</strong> GitHub Pages héberge des pages statiques. Une fonctionnalité qui nécessite un serveur, une base de données ou un traitement sécurisé doit être développée et configurée séparément ; elle ne doit pas être présentée comme opérationnelle sans test.</div>
+</article>
+
+<article class="doc-content">
+<h2>8. Vérifications et tests</h2>
+<p>Les vérifications portent sur les points essentiels à la consultation du portfolio :</p>
+<ul><li>ouvrir chaque page à partir du menu et des liens internes ;</li><li>vérifier le chargement des images et des documents PDF ;</li><li>contrôler la lisibilité des textes et des contrastes ;</li><li>tester l’affichage sur une largeur d’écran réduite ;</li><li>vérifier que les boutons conduisent vers la bonne page ou la bonne ressource ;</li><li>contrôler le résultat après publication sur GitHub Pages.</li></ul>
+<p>Ces tests doivent être renouvelés après les changements importants afin d’éviter les liens cassés et les différences d’affichage entre les pages.</p>
+</article>
+
+<article class="doc-content">
+<h2>9. Bilan et améliorations envisagées</h2>
+<p>La réalisation de ce portfolio m’a permis de mettre en pratique la structuration de pages web, l’utilisation de HTML et CSS, l’organisation des fichiers, la gestion d’un dépôt GitHub et la publication d’un site statique. Elle m’a également appris à prendre en compte la lisibilité, la navigation et l’adaptation aux différents écrans.</p>
+<p>Les prochaines améliorations pourront concerner l’enrichissement des contenus, l’ajout de nouvelles réalisations réelles au fur et à mesure de la formation, l’amélioration de l’accessibilité et la poursuite des tests sur plusieurs appareils.</p>
+</article>
+
+<div class="doc-footer"><a class="doc-button" href="epreuve5.html">Retour au tableau de synthèse</a><a class="doc-button" href="index.html">Retour à l’accueil</a></div>
+</div></section></main>
+<footer><div class="container">© 2026 DJÉDJÉ JEAN BRICE EMMANUEL ZOGBA · Portfolio personnel</div></footer>
+</body></html>
